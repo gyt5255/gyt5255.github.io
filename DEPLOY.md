@@ -108,13 +108,21 @@ GitHub Pages 从 main 分支提供服务
 | 数据库 | MongoDB Atlas 集群 `cluster0.ylxzcrh.mongodb.net`，用户 `token2026` |
 | 前端版本 | Twikoo 2.0.18（jsDelivr CDN） |
 | 前端配置位置 | `_config.fluid.yml` → `twikoo.envId` |
+| 图片上传图床 | 腾讯云 COS（S3 兼容模式），桶 `twikoo-1356856354`，地域 `ap-guangzhou` |
 
-**工作原理**：评论数据存在 MongoDB Atlas → Netlify 云函数作为 API → 博客前端通过 `envId` 调用。
+**工作原理**：评论数据存在 MongoDB Atlas → Netlify 云函数作为 API → 博客前端通过 `envId` 调用。评论图片上传走腾讯云 COS：云函数用 S3 协议签名后 PUT 到 COS，返回公开 URL 存进评论。
+
+**图床配置**（存于 MongoDB `test.config` 集合，非源码）：
+- `IMAGE_CDN: s3`、`S3_BUCKET: twikoo-1356856354`、`S3_REGION: ap-guangzhou`
+- `S3_ENDPOINT` / `S3_CDN_URL`: `https://twikoo-1356856354.cos.ap-guangzhou.myqcloud.com`（**完整桶域名**）
+- `S3_FORCE_PATH_STYLE: false`（COS 要求虚拟域名风格，必须为 false）
+- `S3_ACCESS_KEY_ID` / `S3_SECRET_ACCESS_KEY`: 腾讯云 API 密钥（SecretId / SecretKey）
 
 **维护要点**：
-- MongoDB 密码 / Netlify token 只存在 Netlify 环境变量和 GitHub Secrets 中，源码里没有明文密码
+- MongoDB 密码 / Netlify token / 腾讯云密钥只存在 Netlify 环境变量和数据库配置中，源码里没有明文密码
 - 若数据库密码变更，需同步更新 Netlify 站点 `xwc` 的环境变量 `MONGODB_URI`，然后重新部署云函数
 - MongoDB Atlas 的 Network Access 需保持 `0.0.0.0/0` 放行（云函数出口 IP 不固定）
+- COS 存储桶权限需保持「公有读私有写」，否则图片链接打不开；腾讯云密钥变更需同步更新数据库 `test.config` 里的 `S3_SECRET_ACCESS_KEY`
 - 管理评论：首次打开某篇文章的评论区，点右上角 ⚙ 图标可设置管理密码，之后即可审核/删除评论
 
 ---
