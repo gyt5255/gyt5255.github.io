@@ -6,11 +6,15 @@
 
 | 项目 | 状态 |
 |------|------|
-| 博客地址 | **https://gyt5255.github.io** |
+| 主站地址 | **https://gyt5255.github.io** |
+| 国内加速镜像 | **https://gyt5255-blog.netlify.app**（推荐国内访问） |
 | 沙箱预览 | https://a7aa71da350610379.app.workbuddy.host/?sharecode=ZQEWMWID7X |
 | 部署方式 | GitHub Actions（Token 存于 GitHub Secrets，本地无明文） |
 | 源码分支 | `source` |
 | 部署分支 | `main`（GitHub Pages 源） |
+| 自动同步 | 推送源码后，GitHub Pages 与 Netlify 镜像同时自动更新 |
+
+> 💡 **访问建议**：两个地址内容完全一致。国内网络访问 GitHub Pages 时快时慢，若遇到打不开或很慢，改用 Netlify 镜像地址即可。
 
 ---
 
