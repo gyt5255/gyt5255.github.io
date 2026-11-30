@@ -4,10 +4,10 @@
 
 # Site
 title: 我的博客
-subtitle: 记录生活与技术
-description: 一个用 Hexo 搭建的个人博客，记录学习与生活中的点滴
-keywords: 博客, 技术, 生活
-author: 博主
+subtitle: 记录生活
+description: 一个用 Hexo 搭建的个人博客，记录生活中的点滴
+keywords: 博客,生活
+author: 享午辰
 language: zh-CN
 timezone: Asia/Shanghai
 
