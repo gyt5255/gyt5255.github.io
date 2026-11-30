@@ -97,7 +97,29 @@ GitHub Pages 从 main 分支提供服务
 
 ---
 
-## 六、国内访问优化
+## 六、评论系统（Twikoo）
+
+博客文章底部已启用 **Twikoo 评论**，访客**无需登录**，填昵称即可用中文评论，支持表情和图片。
+
+| 项目 | 值 |
+|------|------|
+| 后端（云函数） | `https://xwc.netlify.app/.netlify/functions/twikoo` |
+| 后端控制台 | https://app.netlify.com/projects/xwc |
+| 数据库 | MongoDB Atlas 集群 `cluster0.ylxzcrh.mongodb.net`，用户 `token2026` |
+| 前端版本 | Twikoo 2.0.18（jsDelivr CDN） |
+| 前端配置位置 | `_config.fluid.yml` → `twikoo.envId` |
+
+**工作原理**：评论数据存在 MongoDB Atlas → Netlify 云函数作为 API → 博客前端通过 `envId` 调用。
+
+**维护要点**：
+- MongoDB 密码 / Netlify token 只存在 Netlify 环境变量和 GitHub Secrets 中，源码里没有明文密码
+- 若数据库密码变更，需同步更新 Netlify 站点 `xwc` 的环境变量 `MONGODB_URI`，然后重新部署云函数
+- MongoDB Atlas 的 Network Access 需保持 `0.0.0.0/0` 放行（云函数出口 IP 不固定）
+- 管理评论：首次打开某篇文章的评论区，点右上角 ⚙ 图标可设置管理密码，之后即可审核/删除评论
+
+---
+
+## 七、国内访问优化
 
 GitHub Pages 在国内访问速度不稳定。如需加速，可以把 `public/` 目录的内容也上传到：
 
