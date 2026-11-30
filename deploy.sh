@@ -13,7 +13,6 @@ set -e
 cd "$(dirname "$0")"
 
 MESSAGE="${1:-更新博客 $(date '+%Y-%m-%d %H:%M')}"
-REMOTE_URL="${GITHUB_REMOTE:-https://github.com/gyt5255/gyt5255.github.io.git}"
 
 echo "🚀 开始发布博客..."
 
@@ -28,12 +27,7 @@ fi
 
 # 推送到 source 分支（会触发 GitHub Actions）
 echo "📤 推送源码到 source 分支..."
-if git remote get-url origin >/dev/null 2>&1; then
-  git push origin source
-else
-  # 没有配置 remote（不带 Token，公开仓库推送时需本地已配置 Git 凭据）
-  git push "$REMOTE_URL" source
-fi
+git push origin source
 
 echo ""
 echo "🎉 已推送！GitHub Actions 正在自动构建并部署..."
