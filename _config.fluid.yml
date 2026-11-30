@@ -900,7 +900,7 @@ remark42:
 # Based on Tencent CloudBase
 # See: https://twikoo.js.org
 twikoo:
-  envId: https://xwc.netlify.app
+  envId: https://xwc.netlify.app/.netlify/functions/twikoo
   region: ap-shanghai
   path: window.location.pathname
 
