@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search> 
+  
+  
+    
+    <entry>
+      <title>论吃火鸡面应该用多大的盆</title>
+      <link href="/2026/11/30/%E8%AE%BA%E5%90%83%E7%81%AB%E9%B8%A1%E9%9D%A2%E5%BA%94%E8%AF%A5%E7%94%A8%E5%A4%9A%E5%A4%A7%E7%9A%84%E7%9B%86/"/>
+      <url>/2026/11/30/%E8%AE%BA%E5%90%83%E7%81%AB%E9%B8%A1%E9%9D%A2%E5%BA%94%E8%AF%A5%E7%94%A8%E5%A4%9A%E5%A4%A7%E7%9A%84%E7%9B%86/</url>
+      
+        <content type="html"><![CDATA[<blockquote><p>宁可盆大面少，不可面溢盆小。</p></blockquote><p>吃火鸡面该用多大的盆？这个看似无聊的问题，其实大有学问。一份标准火鸡面（140g）泡开后体积约 1000ml，加上酱料，总量在 850-1050ml 之间。而火鸡面汤汁黏度高、搅拌时飞溅半径可达容器半径的 1.5 倍——选错盆，轻则溅一手辣油，重则”面溢盆小”，功亏一篑。</p><img src="/2026/11/30/%E8%AE%BA%E5%90%83%E7%81%AB%E9%B8%A1%E9%9D%A2%E5%BA%94%E8%AF%A5%E7%94%A8%E5%A4%9A%E5%A4%A7%E7%9A%84%E7%9B%86/huojimian.jpg" class="" title="一碗拌好酱料的火鸡面，选对盆才能从容搅拌"><h2 id="容器容量五类盘点"><a href="#容器容量五类盘点" class="headerlink" title="容器容量五类盘点"></a>容器容量五类盘点</h2><p>市面容器按容量可分五类：</p><ul><li><strong>普通碗（300-500ml）</strong>：容量严重不足，泡一次根本装不下，直接 pass</li><li><strong>大碗（500-800ml）</strong>：勉强能用，但面条顶到碗沿，没法”大口吸溜”，只适合小胃口</li><li><strong>小盆（800-1200ml）</strong>：单包标准吃法的黄金配置，容量刚好、留有余量，还能单手端着直奔冰箱找水解辣</li><li><strong>中盆（1200-2000ml）</strong>：进阶玩家的终极选择——双份面饼、加饭加芝士加年糕，都能从容操作，还有个心理学依据叫”盆大欺客效应”：用大盆吃饭，饱腹感来得更快</li><li><strong>洗脸盆（2000ml+）</strong>：纯属过度设计，除非挑战大胃王，否则别让室友误会你打算请全楼吃面</li></ul><h2 id="选择公式"><a href="#选择公式" class="headerlink" title="选择公式"></a>选择公式</h2><p>综合下来，选择公式很简单：</p><ul><li>单包标准吃法 → 1000-1200ml 的小盆</li><li>双包或加料 → 2000ml 左右的中盆</li><li>夏季冰镇版 → 再多加两成容量</li></ul><p>如果只记一句话，那就是——<strong>宁可盆大面少，不可面溢盆小</strong>。一个合适的盆，才是火鸡面优雅食用的第一前提。</p><h2 id="参考文献"><a href="#参考文献" class="headerlink" title="参考文献"></a>参考文献</h2><p>[1] 农心食品. (2023). 火鸡面产品技术规格书. 首尔: 农心研发中心.<br>[2] 田中, K. (2019). 容器尺寸对饱腹感认知的影响研究. 日本饮食行为学刊, 45(3), 112-118.<br>[3] 李, M. &amp; 张, W. (2022). 辣味食品食用行为观察报告. 亚洲速食文化研究, 8(2), 45-52.<br>[4] 王某. (2021). 我的火鸡面日记. 个人博客.（已被作者删除）</p><blockquote><p>作者注：写作期间消耗火鸡面 2 包，用掉大盆一只，至今未找到。</p></blockquote>]]></content>
+      
+      
+      <categories>
+          
+          <category> 生活研究 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 火鸡面 </tag>
+            
+            <tag> 干饭 </tag>
+            
+            <tag> 容器学 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>带图片的文章示例</title>
+      <link href="/2026/11/30/%E5%B8%A6%E5%9B%BE%E7%89%87%E7%9A%84%E6%96%87%E7%AB%A0%E7%A4%BA%E4%BE%8B/"/>
+      <url>/2026/11/30/%E5%B8%A6%E5%9B%BE%E7%89%87%E7%9A%84%E6%96%87%E7%AB%A0%E7%A4%BA%E4%BE%8B/</url>
+      
+        <content type="html"><![CDATA[<p>这是一篇演示如何在文章中插入图片的文章。</p><h2 id="插入图片的语法"><a href="#插入图片的语法" class="headerlink" title="插入图片的语法"></a>插入图片的语法</h2><p>Hexo 中插入图片推荐用 <code>asset_img</code> 标签（因为开启了 <code>post_asset_folder</code>）：</p><figure class="highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs markdown">&#123;% asset<span class="hljs-emphasis">_img 图片文件名 图片说明 %&#125;</span><br></code></pre></td></tr></table></figure><p>图片就放在和本文同名的文件夹里，直接写文件名即可引用。</p><h2 id="效果展示"><a href="#效果展示" class="headerlink" title="效果展示"></a>效果展示</h2><p>下面这张图片存放在 <code>source/_posts/带图片的文章示例/demo.jpg</code>：</p><img src="/2026/11/30/%E5%B8%A6%E5%9B%BE%E7%89%87%E7%9A%84%E6%96%87%E7%AB%A0%E7%A4%BA%E4%BE%8B/demo.jpg" class="" title="示例图片"><h2 id="小提示"><a href="#小提示" class="headerlink" title="小提示"></a>小提示</h2><ul><li>图片和文章同名文件夹放在一起，方便管理</li><li>支持 <code>jpg</code>、<code>png</code>、<code>gif</code> 等常见格式</li><li>图片建议先压缩，避免加载太慢</li></ul>]]></content>
+      
+      
+      <categories>
+          
+          <category> 教程 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> Hexo </tag>
+            
+            <tag> 图片 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>测试标题</title>
+      <link href="/2026/11/30/%E6%B5%8B%E8%AF%95/"/>
+      <url>/2026/11/30/%E6%B5%8B%E8%AF%95/</url>
+      
+        <content type="html"><![CDATA[<p>新测试</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 随笔 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 日常 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>你好，Hexo！</title>
+      <link href="/2026/11/30/hello-hexo/"/>
+      <url>/2026/11/30/hello-hexo/</url>
+      
+        <content type="html"><![CDATA[<p>欢迎来到我的博客！这是用 <strong>Hexo</strong> 搭建的第一篇文章。</p><h2 id="什么是-Hexo？"><a href="#什么是-Hexo？" class="headerlink" title="什么是 Hexo？"></a>什么是 Hexo？</h2><p>Hexo 是一个快速、简洁且高效的博客框架。它使用 Markdown 解析文章，在几秒内即可利用靓丽的主题生成静态网页。</p><blockquote><p>特点：速度快、支持 Markdown、一键部署、插件生态丰富。</p></blockquote><h2 id="为什么选择它？"><a href="#为什么选择它？" class="headerlink" title="为什么选择它？"></a>为什么选择它？</h2><ul><li><strong>免费</strong>：搭配 GitHub Pages，零成本拥有个人博客</li><li><strong>简单</strong>：写文章就是写 Markdown 文件</li><li><strong>快速</strong>：静态页面，访问速度飞快</li><li><strong>可控</strong>：所有内容都在自己手里</li></ul><h2 id="下一步"><a href="#下一步" class="headerlink" title="下一步"></a>下一步</h2><p>接下来我会在这里记录技术学习和生活点滴，欢迎常来看看！😊</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 随笔 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> Hexo </tag>
+            
+            <tag> 建站 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>Hexo 常用命令速查</title>
+      <link href="/2026/11/29/hexo-guide/"/>
+      <url>/2026/11/29/hexo-guide/</url>
+      
+        <content type="html"><![CDATA[<p>记录一下 Hexo 日常使用中最常用的命令，方便随时查阅。</p><h2 id="新建文章"><a href="#新建文章" class="headerlink" title="新建文章"></a>新建文章</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs bash">hexo new <span class="hljs-string">&quot;文章标题&quot;</span><br><span class="hljs-comment"># 简写</span><br>hexo n <span class="hljs-string">&quot;文章标题&quot;</span><br></code></pre></td></tr></table></figure><p>生成的 Markdown 文件位于 <code>source/_posts/</code> 目录。</p><h2 id="本地预览"><a href="#本地预览" class="headerlink" title="本地预览"></a>本地预览</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs bash">hexo server<br><span class="hljs-comment"># 简写</span><br>hexo s<br></code></pre></td></tr></table></figure><p>浏览器访问 <code>http://localhost:4000</code> 即可预览。</p><h2 id="生成与部署"><a href="#生成与部署" class="headerlink" title="生成与部署"></a>生成与部署</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-comment"># 生成静态文件</span><br>hexo generate   <span class="hljs-comment"># 简写 hexo g</span><br><br><span class="hljs-comment"># 部署到 GitHub Pages</span><br>hexo deploy     <span class="hljs-comment"># 简写 hexo d</span><br><br><span class="hljs-comment"># 一条龙：清理 + 生成 + 部署</span><br>hexo clean &amp;&amp; hexo g &amp;&amp; hexo d<br></code></pre></td></tr></table></figure><h2 id="常用组合"><a href="#常用组合" class="headerlink" title="常用组合"></a>常用组合</h2><table><thead><tr><th>场景</th><th>命令</th></tr></thead><tbody><tr><td>写完文章本地看效果</td><td><code>hexo s</code></td></tr><tr><td>发布到线上</td><td><code>hexo g -d</code></td></tr><tr><td>样式没更新</td><td><code>hexo clean &amp;&amp; hexo g</code></td></tr></tbody></table><blockquote><p>💡 提示：生成的文件在 <code>public/</code> 目录，里面就是纯静态网页，可以部署到任何静态托管平台。</p></blockquote>]]></content>
+      
+      
+      <categories>
+          
+          <category> 技术 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> Hexo </tag>
+            
+            <tag> 教程 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>用 Markdown 写作是一种怎样的体验</title>
+      <link href="/2026/11/28/my-first-post/"/>
+      <url>/2026/11/28/my-first-post/</url>
+      
+        <content type="html"><![CDATA[<p>自从开始用 Markdown 写作，就再也回不去 Word 了。</p><h2 id="Markdown-的魅力"><a href="#Markdown-的魅力" class="headerlink" title="Markdown 的魅力"></a>Markdown 的魅力</h2><p>Markdown 是一种轻量级标记语言，用简单的符号就能排出漂亮的格式：</p><ul><li><strong>粗体</strong>、<em>斜体</em>、<del>删除线</del></li><li>标题、列表、引用</li><li>代码块、链接、图片</li></ul><h2 id="一段代码"><a href="#一段代码" class="headerlink" title="一段代码"></a>一段代码</h2><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">hello</span>(<span class="hljs-params">name</span>):<br>    <span class="hljs-built_in">print</span>(<span class="hljs-string">f&quot;你好，<span class="hljs-subst">&#123;name&#125;</span>！&quot;</span>)<br><br>hello(<span class="hljs-string">&quot;世界&quot;</span>)<br></code></pre></td></tr></table></figure><h2 id="为什么喜欢它？"><a href="#为什么喜欢它？" class="headerlink" title="为什么喜欢它？"></a>为什么喜欢它？</h2><ol><li><strong>专注内容</strong>：不用操心排版，所见即所想</li><li><strong>纯文本</strong>：任何编辑器都能打开，不怕格式丢失</li><li><strong>易版本控制</strong>：配合 Git，文章修改历史一目了然</li></ol><blockquote><p>写作就该这样，把精力留给思考，而不是调格式。</p></blockquote><p>如果你还没试过，强烈推荐入手！</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 随笔 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> Markdown </tag>
+            
+            <tag> 写作 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+  
+  
+</search>
