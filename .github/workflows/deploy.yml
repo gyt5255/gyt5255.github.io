@@ -47,3 +47,10 @@ jobs:
           user_name: github-actions[bot]
           user_email: github-actions[bot]@users.noreply.github.com
           commit_message: '自动部署：${{ github.event.head_commit.message }}'
+
+      # 6. 同步到 Netlify 镜像（国内访问加速）
+      - name: 同步到 Netlify
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_TOKEN }}
+          NETLIFY_SITE_ID: 0f175940-9fe9-46c2-987c-87a29fb0af7e
+        run: npx netlify-cli deploy --dir=public --prod --no-telemetry
